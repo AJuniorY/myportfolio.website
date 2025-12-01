@@ -1,309 +1,222 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Grandis - Portfolio</title>
-    <link rel="stylesheet" hef="style.css">
-    <link href="https:///fonts.googleapis.com/css2?family=Poppins:wghts@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudfare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>AYD James Dogbey — Portfolio</title>
+  <meta name="description" content="AYD James Dogbey — AI-oriented Full Stack Engineer with DevOps expertise. Portfolio showcasing projects, skills and contact.">
+  <link rel="icon" href="favicon.ico">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#0f1724">
 </head>
 <body>
+  <header>
+    <nav id="navbar" class="nav" aria-label="Primary">
+      <div class="container nav-inner">
+        <a class="logo" href="#home">AYD James Dogbey</a>
+        <button class="hamburger" id="hamburger" aria-controls="primary-menu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+        <ul id="primary-menu" class="nav-menu" role="menu">
+          <li role="none"><a role="menuitem" href="#home" class="nav-link">Home</a></li>
+          <li role="none"><a role="menuitem" href="#about" class="nav-link">About</a></li>
+          <li role="none"><a role="menuitem" href="#skills" class="nav-link">Skills</a></li>
+          <li role="none"><a role="menuitem" href="#projects" class="nav-link">Projects</a></li>
+          <li role="none"><a role="menuitem" href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
 
-    <!-- Navigation -->
-     <nav id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href=#home>AYD James Dogbey</a>
-            </div>
-            <ul class="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
-            <div class="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero" aria-label="Home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Hi, I'm <span class="accent">AYD James Dogbey</span></h1>
+          <p class="lead">AI-oriented Full Stack Software Engineer • DevOps • Product-minded. I design and build high-quality web products and delightful user experiences.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="#projects">View My Work</a>
+            <a class="btn btn-ghost" href="#contact">Get In Touch</a>
+          </div>
+          <div class="hero-meta">
+            <span class="meta-item"><i class="fa-solid fa-briefcase"></i> 10+ projects</span>
+            <span class="meta-item"><i class="fa-solid fa-award"></i> 2+ years experience</span>
+          </div>
         </div>
-     </nav>
-
-     <!-- Hero Section -->
-      <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Hi, I'm <span class="highlight">AYD James Dogbey, Junior.</span></h1>
-                <p class="hero-subtitle">An Artificial Intelligent Oriented Full Stack Software Engineer with DevOps expertise passionate about creating amazing experiences.</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
-                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
-                </div>
-                <div class="hero-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-user">
-                            <p>[Photo]</p>
-                        </i>
-                    </div>
-                </div>
-            </div>
+        <div class="hero-media" aria-hidden="true">
+          <!-- Replace with a real profile image -->
+          <div class="avatar">
+            <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Profile placeholder">
+              <rect width="120" height="120" rx="16" fill="#0f1724"/>
+              <text x="50%" y="54%" text-anchor="middle" fill="#9ca3af" font-family="Poppins" font-size="18">Your Photo</text>
+            </svg>
+          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- About Section -->
-       <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title"> About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Hello! I'm AYD James Dogbey Junior, a passionate Artificial Intelligent Full Stack Software Engineer with DevOps expertise, with a love for creating beautiful, sleek, and functional websites and software applications.</p>
-                    <p>I have experience in Artificial development, full stack software engineering with frontend and backend expertise, product design, EdTech systems, finTech solutions, and startup strategy. </p>
-                    <p>When I'm not coding, you can find me exploring Artificial ideas, studying engineering concepts, reading business books, and designing new product concepts. </p>
-                    <div class="about-stats">
-                        <div class="stat">
-                        <h3>2+</h3>
-                        <p>Years Experience</p>
-                        </div>
-                        <div class="stats">
-                            <h3>10+</h3>
-                            <p>Projects Completed</p>
-                        </div>
-                        <div class="stats">
-                            <h3>5+</h3>
-                            <p>Happy Clients</p>    
-                    </div>
-                </div>
+    <!-- About -->
+    <section id="about" class="section" aria-label="About">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>I'm a Full Stack Software Engineer focusing on AI-driven solutions with DevOps experience. I build efficient, maintainable systems and beautiful UIs that solve real user problems.</p>
+            <p>I specialize in frontend development (React, Vue), backend APIs (Node.js), cloud deployment and product design. I enjoy working on EdTech, FinTech and startup projects.</p>
+          </div>
+          <div class="about-stats" aria-hidden="true">
+            <div class="stat">
+              <h3>2+</h3><p>Years Experience</p>
             </div>
-            <div class="about-image">
-                <div class="image-placeholder">
-                    <i class="fas fa-user-tie"></i>
-                    <p>About Photo</p>
-                </div>
+            <div class="stat">
+              <h3>10+</h3><p>Projects Completed</p>
             </div>
-        </div>    
-    </div>
-</section>
-
-<!-- Skills Section -->
- <section id="skills" class="skills">
-    <div class="container">
-        <h2 class="section-title"> My Skills</h2>
-        <div class="skills-container">
-            <div class="skill-category">
-                <h3>Technical Skills</h3>
-                <div class="skill-list">
-                    <div class="skill-item">
-                        <span class="skill-name">HTML/CSS</span>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="90"></div>
-                        </div>
-                        <span class="skill-percent">90%</span>
-                    </div>
-                    <div class="skill-item">
-                        <span class="skill-name">JavaScript</span>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="80"></div>
-                        </div>
-                        <span class="skill-percent">80%</span>
-                    </div>
-                    <div class="skill-item">
-                        <span class="skill-name">React</span>
-                        <div class="skill-bar">
-                            <div class="skill skill-progress" data-width="75"></div>
-                        </div>
-                        <span class="skill-percent">75%</span>
-                    </div>
-                    <div class="skill-item">
-                        <span class="skill-name">UI/UX Design</span>
-                        <div class="skill-bar">
-                            <div class="skill-progress" data-width="85"></div>
-                        </div>
-                        <span class="skill-progress">85%</span>
-                    </div>
-                </div>
+            <div class="stat">
+              <h3>5+</h3><p>Happy Clients</p>
             </div>
-            <div class="skill-category">
-                <h3>Professional Skills</h3>
-                <div class="professional-skills">
-                    <div class="pro-skill">Problem Solving</div>
-                    <div class="pro-skill">Communication</div>
-                    <div class="pro-skill">Teamwork</div>
-                    <div class="pro-skill">TIme Management</div>
-                    <div class="pro-skill">Creativity</div>
-                    <div class="pro-skill">Adaptability</div>
-                </div>
-            </div>
+          </div>
         </div>
-    </div>
-</section>
+      </div>
+    </section>
 
-<!-- Projects Section -->
-<section id="projects" class="projects">
-    <div class="container">
-        <h2 class="section-title">My Projects</h2>
+    <!-- Skills -->
+    <section id="skills" class="section" aria-label="Skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Frontend</h3>
+            <div class="skill">
+              <span>HTML / CSS</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="95"></div></div>
+            </div>
+            <div class="skill">
+              <span>JavaScript</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="85"></div></div>
+            </div>
+            <div class="skill">
+              <span>React</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="80"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Backend & DevOps</h3>
+            <div class="skill">
+              <span>Node.js</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="78"></div></div>
+            </div>
+            <div class="skill">
+              <span>Databases</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="72"></div></div>
+            </div>
+            <div class="skill">
+              <span>CI/CD & Cloud</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="70"></div></div>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <h3>Design & Product</h3>
+            <div class="skill">
+              <span>UI/UX</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="82"></div></div>
+            </div>
+            <div class="skill">
+              <span>Product Thinking</span>
+              <div class="skill-bar"><div class="skill-progress" data-percent="80"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section" aria-label="Projects">
+      <div class="container">
+        <h2 class="section-title">Selected Projects</h2>
         <div class="projects-grid">
-
-            <!-- PRoject 1-->
-             <div class="projects-card">
-                <div class="project-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Project TItle 1</h3>
-                    <P>A brief description of my project. Explaination of what it does, technologies used, and my various roles in the project.</P>
-                    <div class="project-tech">
-                        <span class="tech-tag">HTML</span>
-                        <span class="tech-tag">CSS</span>
-                        <span class="tech-tag">JavaScript</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i>Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i>Source Code</a>
-                    </div>
-                </div>
-             </div>
-
-            <!-- Project 2 -->
-             <div class="project-card">
-                <div class="project-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Project Title 2</h3>
-                    <p>A brief description of my project. Explaination of what it does, technologies used, and my various roles in the project.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">React</span>
-                        <span class="tech-tag">Node.js</span>
-                        <span class="tech-tag">MongoDB</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i>Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i>Source Code</a>
-                    </div>
-                </div>
-             </div>
-            
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="project-image">
-                    <div class="image-placeholder">
-                        <i class="fas fa-shopping-cart"></i>
-                    </div>
-                </div>
-                <div class="project-content">
-                    <h3>Project TItle 3</h3>
-                    <p>A brief description of my project. Explaination of what it does, technologies used, and my various roles in the project.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Vue.js</span>
-                        <span class="tech-tag">Firebase</span>
-                        <span class="tech-tag">SASS</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i>Live Demo</a>
-                        <a href="#" class="project-link"><i class="fab fa-github"></i>Source Code</a>
-                    </div>
-                </div>
+          <article class="project-card">
+            <div class="project-thumb"><i class="fa-solid fa-laptop-code"></i></div>
+            <div class="project-body">
+              <h3>Project Title 1</h3>
+              <p>Short description of the project, what it solves and technologies used.</p>
+              <div class="project-tags"><span>React</span><span>Node.js</span><span>Postgres</span></div>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">Source</a>
+              </div>
             </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-thumb"><i class="fa-solid fa-mobile-screen-button"></i></div>
+            <div class="project-body">
+              <h3>Project Title 2</h3>
+              <p>Short description highlighting your role and outcome.</p>
+              <div class="project-tags"><span>Vue</span><span>Firebase</span></div>
+              <div class="project-links">
+                <a href="#" target="_blank" rel="noopener">Live</a>
+                <a href="#" target="_blank" rel="noopener">Source</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section" aria-label="Contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <h2>Get In Touch</h2>
+          <p>I'm open to new opportunities. You can email me or use the form to send a message.</p>
+          <ul class="contact-list">
+            <li><i class="fa-solid fa-envelope"></i><a href="mailto:jamesdogbey@gmail.com">jamesdogbey@gmail.com</a></li>
+            <li><i class="fa-solid fa-phone"></i><a href="tel:+250796396448">+250 796 396 448</a></li>
+            <li><i class="fa-solid fa-location-dot"></i>Rwamagana, Rwanda</li>
+          </ul>
+          <div class="social">
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="your@email.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formMessage" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2025 AYD James Dogbey. All rights reserved.</p>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-</section>
+  </footer>
 
-<!-- Contact Section -->
-<section id="contact" class="contact">
-    <div class="container">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-container">
-            <div class="contact-info">
-                <h3>Let's Connect</h3>
-                <p>I'm currently open to new opportunities and would love to hear from you. Whether you have a question or just want to say hi, feel free to reach out!</p>
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <i class="fas fa-envelope"></i>
-                    </div>
-                        <h4>Email</h4>
-                        <p>jamesdogbey@gmail.com</p>
-                    </div>
-                </div>
-                <div class="contact-item">
-                    <i class="fas fa-phone"></i>
-                </div>
-                    <h4>Phone</h4>
-                    <p>+250 796 396 448</p>
-                </div>
-            </div>
-            <div class="contact-item">
-                <i class="fas fa-map-marker-alt"></i>
-            </div>
-                <h4>Location</h4>
-                <p>Rwamagana, Rwanda</p>
-            </div>
-        </div>
-    </div>
-    <div class="social-links">
-        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
-        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
-        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-        <a href="#" class="social-link"><i class="fa-instagram"></i></a>
-    </div>
-</div>
-<div class="contact-form">
-    <form id="contactForm">
-        <div class="form-group">
-            <label for="name">James AYD Dogbey, Junior</label>
-            <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-group">
-            <label for="email">jamesdogbey@gmail.com</label>
-            <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-group">
-            <label for="subject"> Subject</label>
-            <input type="text" id="subject" name="subject" required>
-        </div>
-        <div class="form-group">
-            <label for="message">My Message</label>
-            <textarea id="message" name="message" rows="5" required></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Send Message</button>
-    </form>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Footer -->
-<footer class="footer">
-    <div class="container">
-        <div class="footer-content">
-            <div class="footer-text">
-                <p>&copy; 2025 AYD James Dogbey, Junior. All rights reserved.</p>
-            </div>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </div>
-    </div>
-</footer>
-
-<script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
