@@ -16,7 +16,7 @@ document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', 
 // Navbar background change on scroll
 window.addEventListener('scroll', () => {
     const navbar = document.getElementById('navbar');
-    if (window.scroll > 50) {
+    if (window.scrollY > 50) {
         navbar.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
         navbar.style.boxShadow = '0 4px 6px -1px rgba(0, 0, 0, 0.1)';
     } else {
